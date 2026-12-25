@@ -1,0 +1,8 @@
+name: upzip
+description: Upload a prepared zip file as a workflow artifact, byte for byte
+inputs:
+  name: { required: true, description: artifact name }
+  file: { required: true, description: zip file to upload }
+runs:
+  using: node24
+  main: index.js
